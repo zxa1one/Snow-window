@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f6fb"><title>远窗 · 我的 Mac</title>
+<link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><b><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="10" fill="#2356dc"/><rect x="6" y="8" width="20" height="15" rx="3" stroke="white" stroke-width="2"/><path d="M6 13h20M12 13v10" stroke="white" stroke-width="2"/></svg>远窗</b><span id="state">正在连接</span><button id="exit">断开</button></header>
+<div id="hint" role="alert" hidden></div>
+<section id="offline"><h2>连接这台 Mac</h2><p>请在 Mac 上打开远窗，开始共享，再使用手机相机扫描二维码。</p><button id="retry">重新连接</button></section>
+<article hidden>
+<div class="tabs" id="tabs"></div>
+<div class="bar"><strong id="title"></strong><button id="raise">唤起</button></div>
+<div class="stage"><div id="viewport"><img alt="正在获取窗口画面" draggable="false" id="shot"></div>
+<div id="tools"><button id="minus" aria-label="缩小">−</button><span id="zoom">100%</span><button id="plus" aria-label="放大">＋</button><i></i><button id="pause">暂停</button><button id="fresh">刷新</button></div></div>
+<div class="line"><span id="mode"></span><span id="time"></span></div>
+<section id="controls">
+<div id="keys"><button data-action="up">↑ 上滚</button><button data-action="down">↓ 下滚</button><button data-action="escape">Esc</button><button data-action="delete">退格</button></div>
+<div class="compose"><input id="text" autocomplete="off" maxlength="2000" placeholder="先点画面中的输入框" aria-label="发送到 Mac 的文字"><button id="write">输入文字</button></div>
+<div class="line"><span>输入后，请核对画面再回车</span><button data-action="enter" id="enter">回车 ↵</button></div>
+</section>
+<div class="prefs"><label><input type="checkbox" id="remember">记住本次共享</label>
+<select id="rate" aria-label="画面刷新间隔"><option value="1400">标准刷新</option><option value="7000">省流量 · 7 秒</option><option value="0">手动刷新</option></select></div>
+<footer>仅在私人手机勾选记住。可将此页加入书签，Mac 停止共享后需重新扫码。<br>页面转入后台会暂停刷新。仅在信任的设备上保持连接。</footer>
+</article></main></body></html>

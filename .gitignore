@@ -1,0 +1,8 @@
+.DS_Store
+.testdir
+*.xcuserstate
+xcuserdata/
+build/
+DerivedData/
+*.app/
+交给反重力.md
